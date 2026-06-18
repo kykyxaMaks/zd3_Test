@@ -1,0 +1,5 @@
+C:\PashkovPR22\TestProject1\obj\Debug\net5.0\TestProject1.csproj.AssemblyReference.cache
+C:\PashkovPR22\TestProject1\obj\Debug\net5.0\TestProject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\PashkovPR22\TestProject1\obj\Debug\net5.0\TestProject1.AssemblyInfoInputs.cache
+C:\PashkovPR22\TestProject1\obj\Debug\net5.0\TestProject1.AssemblyInfo.cs
+C:\PashkovPR22\TestProject1\obj\Debug\net5.0\TestProject1.csproj.CoreCompileInputs.cache
